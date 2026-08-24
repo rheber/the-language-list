@@ -40,6 +40,7 @@ Pull requests welcome.
 |[Nim](https://github.com/nim-lang/Nim)|Nim is a statically typed compiled systems programming language. It combines successful concepts from mature languages like Python, Ada and Modula. Its design focuses on efficiency, expressiveness, and elegance (in that order of priority).|
 |[Odin](https://github.com/odin-lang/Odin)|Odin Programming Language|
 |[P](https://github.com/p-org/P)|The P programming language.|
+|[SEMAPRAX](https://github.com/wavect/semaprax)|Experimental agent-native systems programming language for semantic identity and verified Native64/Wasm32 compilation ([website](https://wavect.io/semaprax/); v0.2 pre-alpha).|
 |[Senegal](https://github.com/SenegalLang/Senegal)|Senegal programming language|
 |[Throbol](https://gitlab.com/tlb/throbol)||
 |[Vale](https://github.com/ValeLang/Vale)|Compiler for the Vale programming language - http://vale.dev/|
@@ -142,4 +143,3 @@ Pull requests welcome.
 |[quint](https://github.com/informalsystems/quint)|Quint is an executable specification language with design and tooling focused on usability. It is based on the Temporal Logic of Actions|
 |[smithy](https://github.com/awslabs/smithy)|Smithy is a protocol-agnostic interface definition language and set of tools for generating clients, servers, and documentation for any programming language.|
 |[taxilang](https://github.com/taxilang/taxilang)|Taxi is a language for describing APIs, data models, and how everything relates|
-
